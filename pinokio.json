@@ -1,0 +1,15 @@
+{
+  "title": "Image Extender",
+  "description": "AI outpainting and 2D game-art studio powered by Gemini image models through OpenRouter.",
+  "icon": "icon.svg",
+  "links": [{
+    "title": "Project",
+    "links": [{
+      "title": "GitHub",
+      "value": "https://github.com/boona13/image-extender"
+    }, {
+      "title": "OpenRouter Keys",
+      "value": "https://openrouter.ai/keys"
+    }]
+  }]
+}

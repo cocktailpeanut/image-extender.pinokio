@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Image Extender">
+  <defs>
+    <linearGradient id="sky" x1="44" y1="42" x2="212" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#51c4ff"/>
+      <stop offset="0.45" stop-color="#6f7cff"/>
+      <stop offset="1" stop-color="#1b2240"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="66" y1="74" x2="190" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff6a3"/>
+      <stop offset="0.48" stop-color="#ff8d52"/>
+      <stop offset="1" stop-color="#7344ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="54" fill="#111827"/>
+  <path d="M44 62c0-9.9 8.1-18 18-18h132c9.9 0 18 8.1 18 18v132c0 9.9-8.1 18-18 18H62c-9.9 0-18-8.1-18-18V62Z" fill="url(#sky)"/>
+  <path d="M78 78h100v100H78V78Z" fill="url(#panel)"/>
+  <path d="M78 150l26-31 25 24 18-19 31 42v12H78v-28Z" fill="#18213a" opacity=".72"/>
+  <circle cx="154" cy="104" r="14" fill="#fff6a3"/>
+  <path d="M44 113H19M44 143H19M212 113h25M212 143h25M113 44V19M143 44V19M113 237v-25M143 237v-25" stroke="#9ff7d5" stroke-width="14" stroke-linecap="round"/>
+  <path d="M78 78h100v100H78V78Z" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <path d="M44 62c0-9.9 8.1-18 18-18h132c9.9 0 18 8.1 18 18v132c0 9.9-8.1 18-18 18H62c-9.9 0-18-8.1-18-18V62Z" fill="none" stroke="#ffffff" stroke-width="10"/>
+</svg>
